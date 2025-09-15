@@ -22,8 +22,8 @@ const Detail = () => {
   }
   
   return (
-    <div className='min-h-screen flex flex-col items-center justify-center'>
-      <h1 className='text-center mb-[1.875rem] text-[1.375rem] font-semibold'>More info:</h1>
+    <div className='container flex flex-col items-center gap-[1.25rem]'>
+      <h1 className='text-[1.375rem] font-semibold'>More info:</h1>
       <div className='w-full max-w-[37.5rem] text-[1.1875rem] flex flex-col items-center gap-[1.25rem] custom-shadow bg-white rounded-[.625rem] p-[.625rem]'>
         <p>Name: {item.name}</p>
         <p>Username: {item.username}</p>
